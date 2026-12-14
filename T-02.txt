@@ -1,0 +1,4 @@
+Card Serial: T-02
+User Story: As an HR Manager, I want to add a new employee to the system, so that their record is stored properly.
+
+Acceptance Criteria: New employee is saved in system database.
