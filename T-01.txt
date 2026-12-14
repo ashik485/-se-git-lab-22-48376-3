@@ -1,0 +1,7 @@
+Card Serial: T-01
+User Story: As an HR Manager, I want to log in to the system with my credentials, so that I can access the HR dashboard securely.
+
+Acceptance Criteria:
+1. Successful login redirects to the HR dashboard.
+2. Valid username and password are required to log in.
+3. Invalid credentials display an error message.
